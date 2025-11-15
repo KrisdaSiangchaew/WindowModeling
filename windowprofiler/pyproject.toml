@@ -1,0 +1,24 @@
+[project]
+name = "windowprofiler"
+version = "0.1.0"
+description = "WindowProfiler using crewAI"
+authors = [{ name = "Your Name", email = "you@example.com" }]
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "crewai[tools]==1.4.1"
+]
+
+[project.scripts]
+windowprofiler = "windowprofiler.main:run"
+run_crew = "windowprofiler.main:run"
+train = "windowprofiler.main:train"
+replay = "windowprofiler.main:replay"
+test = "windowprofiler.main:test"
+run_with_trigger = "windowprofiler.main:run_with_trigger"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.crewai]
+type = "crew"
