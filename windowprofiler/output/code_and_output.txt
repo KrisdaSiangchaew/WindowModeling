@@ -1,0 +1,27 @@
+```python
+import random
+
+def monte_carlo_unfair_coin(flips, p_heads):
+    heads_count = 0
+    tails_count = 0
+
+    for _ in range(flips):
+        if random.random() < p_heads:
+            heads_count += 1
+        else:
+            tails_count += 1
+
+    probability_heads = heads_count / flips
+    probability_tails = tails_count / flips
+
+    return probability_heads, probability_tails
+
+# Parameters
+flips = 10000
+p_heads = 0.7  # 70% chance of getting heads
+
+# Run the simulation
+result = monte_carlo_unfair_coin(flips, p_heads)
+print(f"Probability of Heads: {result[0]:.2f}, Probability of Tails: {result[1]:.2f}")
+```
+Probability of Heads: 0.70, Probability of Tails: 0.30

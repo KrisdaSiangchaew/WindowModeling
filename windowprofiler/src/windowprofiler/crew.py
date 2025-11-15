@@ -20,7 +20,7 @@ class Windowprofiler():
         )
 
     @task
-    def research_task(self) -> Task:
+    def coder_task(self) -> Task:
         return Task(
             config=self.tasks_config['coder_task'],
         )
